@@ -261,6 +261,10 @@ openverse.org that I have asked you to"). This rule is permanent: do not go back
 
 ## 4. Cadence
 
+- **Feed posts per week: 7** (spark#255) — the IG/FB cap `marketing-post` enforces over
+  any 7 days. Seven = one per night, so Robert's one-video-per-night rule below stands; the
+  20h gap already allowed no more.
+
 **Reach first (Robert, 2026-10-21):** "The only focus is getting attention to the app, so
 reach is the most important. Style etc could be anything." Every video so far stayed under
 300 views except the first (669). Reach comes from watch time, completion, rewatches,
