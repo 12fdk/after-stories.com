@@ -1,6 +1,6 @@
 # After Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-09 (nightly build — as-nye-beach N2 photo-mode carousel, channel both: 4 fresh warm-summer-beach-dusk stills + fresh live-phone.webp crop, clean look, Helios Tilt; Postiz cmxgoamzf001kuw7rwmyieu6i IG+FB 2026-12-11T18:00Z + Buffer 6b19cfd8658bb36a5f695179 due 2026-12-11T16:00Z; Claude review round 2 → round 3 pending the stamp)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-10 (as-nye-plan-changed R4 built; Postiz + Buffer scheduled 2026-12-12)
 
 > Plan for a TikTok content program built to grow organic awareness and installs of the
 > **After Stories** app. Every word of copy in this plan must come from the brand sources named
@@ -1419,6 +1419,7 @@ rows are left, new rows follow §6 "When the plan runs short" and name their lan
   as-family-chat (January or winter moments) now build in March: reword or drop them then. The
   queue drops below 7 rows around Mar 18 ("When the plan runs short" applies). Calendar hooks: the Christmas, office
   party and NYE rows point at the blocks; a winter-holiday ski row added.
+2026-12-10 as-nye-plan-changed (R4 Proof Drop, 10 s, proof 1 the plan stays on top): 3 fresh 9:16 stills (night tram stop, steel-blue LED light, magenta wet reflections, coats from behind, blurred board + blank cream slip) + real-app 02_CarPool 15.4–16.8 s (crop 886×760 @ y=240, pad y=130 → 60 px caption clearance, pixel-verified). Music: OPENVERSE FALLBACK synth v4 (mood 4 words exhausted). Beat 4 deviation: "Vote on where to meet and where to go next." (verbatim /nights-out/, fresh in last 12) instead of the design line; s1 has no phone (the slip is the second-watch detail). True peak −0.7 dBTP (limiter 2.6 dB, loudness −14.6 LUFS pass); delivered mp4 re-passed with a two-pass loudnorm (I=−14.0 LUFS, TP=−1.0 dBTP). Postiz cmxi4y8kq001vuw7r5jum992l @ 2026-12-12T17:00Z; Buffer 6b1b295afb84a69829edc30d due 2026-12-12T15:36Z. Claude review: PASS round 3 of 3.
 
 ## 9. Open questions & watch items
 
