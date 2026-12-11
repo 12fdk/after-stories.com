@@ -107,6 +107,7 @@ export function hreflangAlternates(siteUrl: string, path: string, translated: bo
 import type { Copy, EventCopy, HomeCopy, UiCopy } from "../data/i18n-types";
 import type { EventType } from "../data/events";
 import { events as structure } from "../data/events";
+import { guides } from "../data/guides";
 import enCopy from "../data/copy/en";
 import frCopy from "../data/copy/fr";
 import deCopy from "../data/copy/de";
@@ -176,7 +177,11 @@ function mergeEvent(base: EventCopy, l: EventCopy | undefined): EventCopy {
     occasions: strList(base.occasions, l.occasions),
     privacyTitle: str(base.privacyTitle, l.privacyTitle),
     privacy,
-    faq: (base.faq ?? []).map((f, i) => ({ q: str(f.q, l.faq?.[i]?.q), a: str(f.a, l.faq?.[i]?.a) })),
+    faq: [
+      ...(base.faq ?? []).map((f, i) => ({ q: str(f.q, l.faq?.[i]?.q), a: str(f.a, l.faq?.[i]?.a) })),
+      // Questions only this locale's searchers ask (#110) come after the shared ones.
+      ...(l.faq ?? []).slice((base.faq ?? []).length),
+    ],
     closer: str(base.closer, l.closer),
     success: str(base.success, l.success),
     stakes: str(base.stakes, l.stakes),
@@ -188,7 +193,11 @@ function mergeHome(base: HomeCopy, l: HomeCopy | undefined): HomeCopy {
   return {
     title: str(base.title, l.title),
     description: str(base.description, l.description),
-    faq: (base.faq ?? []).map((f, i) => ({ q: str(f.q, l.faq?.[i]?.q), a: str(f.a, l.faq?.[i]?.a) })),
+    faq: [
+      ...(base.faq ?? []).map((f, i) => ({ q: str(f.q, l.faq?.[i]?.q), a: str(f.a, l.faq?.[i]?.a) })),
+      // Questions only this locale's searchers ask (#110) come after the shared ones.
+      ...(l.faq ?? []).slice((base.faq ?? []).length),
+    ],
     hero: {
       prelude: str(base.hero.prelude, l.hero?.prelude),
       h1: strList(base.hero.h1, l.hero?.h1),
@@ -303,7 +312,9 @@ export function localEvents(locale: Locale): EventType[] {
       occasions: e.occasions.map((o, i) => ({ icon: o.icon, name: c.occasions[i] ?? o.name })),
       privacyTitle: c.privacyTitle,
       privacy,
-      faq: e.faq.map((f, i) => ({ q: c.faq[i]?.q ?? f.q, a: c.faq[i]?.a ?? f.a })),
+      guide: guides[locale]?.[e.slug],
+      // A locale may ask more questions than English (its searchers ask them); then use its list.
+      faq: c.faq.length > e.faq.length ? c.faq : e.faq.map((f, i) => ({ q: c.faq[i]?.q ?? f.q, a: c.faq[i]?.a ?? f.a })),
       closer: c.closer,
       success: c.success,
       stakes: c.stakes,

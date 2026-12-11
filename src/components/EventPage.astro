@@ -107,6 +107,40 @@ const breadcrumb = [
 
     <Beats title={event.howTitle} intro={event.empathy} beats={event.beats} locale={locale} />
 
+    {
+      event.guide && (
+        <section id="guide" class="section wrap guide">
+          <div class="guide-head" data-reveal>
+            <h2>{event.guide.title}</h2>
+            <p class="lead">{event.guide.intro}</p>
+          </div>
+          <ol class="guide-steps">
+            {
+              event.guide.steps.map((s) => (
+                <li>
+                  <h3>{s.name}</h3>
+                  <p>{s.text}</p>
+                </li>
+              ))
+            }
+          </ol>
+          <div class="guide-check">
+            <h3>{event.guide.checklistTitle}</h3>
+            <ul>
+              {
+                event.guide.checklist.map((c) => (
+                  <li>
+                    <Icon class="check-icon" name="Check" />
+                    {c}
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </section>
+      )
+    }
+
     <section id="occasions" class="section wrap occasions">
       <h2>{event.occasionsTitle}</h2>
       <ul class="occasion-list" data-reveal>
@@ -386,5 +420,87 @@ const breadcrumb = [
     margin: 0 0.35em;
     border-radius: 999px 999px 0 0;
     background: var(--accent);
+  }
+  /* ---- The how-to guide (only pages whose copy has one): numbered steps, then the checklist ---- */
+  .guide {
+    display: grid;
+    gap: 40px;
+  }
+
+  .guide-head {
+    display: grid;
+    gap: 24px;
+    max-width: 900px;
+  }
+
+  .guide-steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+    display: grid;
+    gap: 16px;
+  }
+
+  @media (min-width: 900px) {
+    .guide-steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .guide-steps li {
+    counter-increment: step;
+    display: grid;
+    gap: 8px;
+    align-content: start;
+    padding: 28px;
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+
+  .guide-steps li::before {
+    content: counter(step);
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: var(--t-head);
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  .guide-steps p {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+
+  .guide-check {
+    display: grid;
+    gap: 20px;
+  }
+
+  .guide-check ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 12px 32px;
+  }
+
+  @media (min-width: 900px) {
+    .guide-check ul {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .guide-check li {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+  }
+
+  .guide-check :global(.check-icon) {
+    width: 18px;
+    height: 18px;
+    color: var(--accent);
+    transform: translateY(3px);
   }
 </style>

@@ -34,6 +34,7 @@ export interface EventCopy {
   privacyTitle: string;
   /** Custom privacy facts; only office-events override the default. Omit to use the default. */
   privacy?: { title: string; text: string }[];
+  /** May hold more questions than English: the extra ones come after and stay (#110). */
   faq: { q: string; a: string }[];
   closer: string;
   success: string;

@@ -80,6 +80,7 @@ function siteNodes(): Node[] {
       "@id": ids.website,
       url: `${SITE_URL}/`,
       name: SITE_NAME,
+      alternateName: "After Story",
       description: DEFINITION,
       inLanguage: "en",
       publisher: { "@id": ids.organization },
@@ -88,7 +89,8 @@ function siteNodes(): Node[] {
       "@type": "MobileApplication",
       "@id": ids.app,
       name: SITE_NAME,
-      alternateName: "After Stories app",
+      // "After Story" is how some people search for the name (GSC, #110); the copy never writes it.
+      alternateName: ["After Stories app", "After Story"],
       description: DEFINITION,
       url: `${SITE_URL}/`,
       image: absolute("/icon-512.png"),
