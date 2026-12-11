@@ -142,4 +142,15 @@ describe("copy fallback", () => {
     expect(ui.figureMorning).toMatch(/6/);
     expect(ui.figurePeople).toMatch(/50/);
   });
+
+  // #110: French searchers want "organiser une réunion de famille": steps, a checklist, more questions.
+  it("[fr] family reunion carries its guide and its extra questions", () => {
+    const fr = localEvents("fr").find((e) => e.slug === "family-reunion")!;
+    const en = localEvents("en").find((e) => e.slug === "family-reunion")!;
+    expect(fr.guide?.steps.length).toBe(6);
+    expect(fr.guide?.checklist.length).toBeGreaterThan(5);
+    expect(fr.faq.length).toBeGreaterThan(en.faq.length);
+    expect(fr.faq[0].q).toBe("Comment organiser une réunion de famille ?");
+    expect(en.guide).toBeUndefined();
+  });
 });

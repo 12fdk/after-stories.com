@@ -7,7 +7,7 @@ import type { Copy } from "../i18n-types";
 const copy: Copy = {
     home: {
       title: 'After Stories: Plan Group Trips, Parties & Nights Out',
-      description: 'An iPhone app for one event with your group: a dinner, a party, a weekend away. Vote on the plan, share photos in one place, save them all with one tap.',
+      description: 'An iPhone app for one event with your group: a dinner, a party, a weekend away. Vote on the plan, share photos, then save the after story with one tap.',
       faq: [
         {
           q: 'What is After Stories?',

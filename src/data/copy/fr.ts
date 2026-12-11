@@ -884,7 +884,7 @@ const copy: Copy = {
       "family-reunion": {
         name: 'Réunion de famille',
         title: 'Organiser une réunion de famille | After Stories',
-        description: 'Organisez la réunion de famille ensemble : votez pour le jour et le lieu, gardez chaque décision en vue et sauvegardez les photos de tous. Supprimé 48 h après.',
+        description: 'Organiser une réunion de famille : les étapes, la checklist, et une app pour voter le jour et le lieu ensemble, puis sauvegarder les photos de tous.',
         headline: [
           'Organisez la réunion de famille.',
           'Ramenez toutes les photos.',
@@ -933,6 +933,18 @@ const copy: Copy = {
         ],
         privacyTitle: 'Ce qui se passe à la réunion reste dans la famille.',
         faq: [
+          {
+            q: 'Comment organiser une réunion de famille ?',
+            a: 'Fixez la date six mois à un an à l\'avance en la faisant voter, choisissez le lieu, décidez du budget, répartissez les tâches, puis invitez toute la famille avec un seul lien. After Stories garde ces décisions au même endroit, en haut de l\'événement, et rassemble les photos de tous le lendemain.',
+          },
+          {
+            q: 'Combien de temps à l\'avance faut-il organiser une réunion de famille ?',
+            a: 'Six mois à un an pour une grande famille dispersée, surtout pour un week-end d\'été ou un gîte à réserver. Deux ou trois mois suffisent pour un déjeuner entre proches. Plus la famille vient de loin, plus la date doit être fixée tôt.',
+          },
+          {
+            q: 'Faut-il faire appel à un organisateur de réunion de famille ?',
+            a: 'Pas forcément. Un organisateur professionnel peut aider pour une très grande réunion. Pour la plupart des familles, une personne qui coordonne et des tâches bien réparties suffisent, où que vive chaque branche de la famille. After Stories garde les votes, le plan et les photos au même endroit.',
+          },
           {
             q: 'Une grande famille peut-elle rejoindre un seul événement ?',
             a: 'Jusqu\'à 50 personnes par événement. De quoi accueillir la plupart des réunions de famille, d\'une poignée de cousins à toute la famille élargie.',

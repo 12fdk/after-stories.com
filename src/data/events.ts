@@ -3,6 +3,7 @@
 // laddish. Never mention price. Never mention deletion without saving the photos first.
 
 import type * as Lucide from "lucide-static";
+import type { Guide } from "./guides";
 
 /** A Lucide icon, by its export name (https://lucide.dev/icons). */
 export type IconName = Exclude<keyof typeof Lucide, "default">;
@@ -58,6 +59,8 @@ export interface EventType {
   occasions: { icon: IconName; name: string }[];
   privacyTitle: string;
   privacy?: Fact[];
+  /** Planning steps and a checklist (StoryBrand: the plan, spelled out). Only where copy has one. */
+  guide?: Guide;
   faq: { q: string; a: string }[];
   closer: string;
   /** StoryBrand: the morning after, when it went right. */

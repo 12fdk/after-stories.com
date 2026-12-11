@@ -7,7 +7,7 @@ import type { Question } from "../lib/seo";
 export const homeTitle = "After Stories: Plan Group Trips, Parties & Nights Out";
 
 export const homeDescription =
-  "An iPhone app for one event with your group: a dinner, a party, a weekend away. Vote on the plan, share photos in one place, save them all with one tap.";
+  "An iPhone app for one event with your group: a dinner, a party, a weekend away. Vote on the plan, share photos, then save the after story with one tap.";
 
 // The first two answer what people ask an assistant before they know the app: what it is, and
 // when they can have it. Keep the first answer to the definition in src/lib/seo.ts.

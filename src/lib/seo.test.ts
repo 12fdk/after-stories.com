@@ -56,6 +56,9 @@ describe("pageGraph", () => {
     expect(ofType(graph, "Organization")?.["@id"]).toBe(ids.organization);
     expect(ofType(graph, "WebSite")?.publisher).toEqual({ "@id": ids.organization });
     expect(ofType(graph, "MobileApplication")?.operatingSystem).toBe("iOS");
+    // People search "after story" (#110): the name variant lives in the graph, not the copy.
+    expect(ofType(graph, "WebSite")?.alternateName).toBe("After Story");
+    expect(ofType(graph, "MobileApplication")?.alternateName).toContain("After Story");
   });
 
   it("links the page to the site and the app with absolute URLs", () => {
