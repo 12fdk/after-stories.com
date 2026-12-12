@@ -62,7 +62,8 @@ imagine they worry about.
 
 ### Ranked topic bank (fallback for a failed scrape)
 
-Derived from the product's own positioning (after-stories.com, 2026-10-18).
+Derived from the product's own positioning (after-stories.com, 2026-10-18);
+entries 11–22 added 2026-12-12 when the first ten were used up.
 The bracketed phrase is the primary keyword people actually search.
 
 1. **Group chat chaos** — why plans die in iMessage/WhatsApp and how to keep one plan alive · *"group chat for planning a night out"* · (one event, Decided) *(used: group-chat-plans, 2026-11-01)*
@@ -71,10 +72,22 @@ The bracketed phrase is the primary keyword people actually search.
 4. **Privacy for a party** — why your group shouldn't be on a public feed · *"private group chat app"* · (private, no feed, location stripped) *(used: privacy-for-a-party, 2026-11-08)*
 5. **Planning a night out with friends** — step by step, from "we should hang out" to the door code · *"how to plan a night out with friends"* · (vote, venue, one stream) *(used: plan-a-night-out-with-friends, 2026-11-10)*
 6. **Birthday party logistics** — the 7 things that go wrong and how to catch them · *"birthday party planning checklist friends"* · (checklist-in-chat, Decided) *(used: birthday-party-logistics, 2026-11-07)*
-7. **Splitting the bill** — decide the format *before* you go · *"how to split the bill with friends"* · (vote, Decided) *(unused)*
-8. **QR invites** — stop typing the address, share a code · *"party invite qr code"* · (QR invite) *(unused)*
-9. **The uninvited** — how to keep a private event private · *"private party invite only"* · (invite-only, no strangers) *(unused)*
-10. **Group trips, light version** — a weekend with friends without a spreadsheet · *"group trip planning app friends"* · (events, Decided, maps links) *(unused)*
+7. **Splitting the bill** — decide the format *before* you go · *"how to split the bill with friends"* · (vote, Decided) *(used: how-to-split-the-bill-with-friends, 2026-11-14)*
+8. **QR invites** — stop typing the address, share a code · *"party invite qr code"* · (QR invite) *(used: party-invite-qr-code, 2026-11-28)*
+9. **The uninvited** — how to keep a private event private · *"private party invite only"* · (invite-only, no strangers) *(used: keep-a-party-private, 2026-12-05)*
+10. **Group trips, light version** — a weekend with friends without a spreadsheet · *"group trip planning app friends"* · (events, Decided, maps links) *(used: group-trip-with-friends, 2026-11-21)*
+11. **New Year's Eve with friends** — one plan for the night instead of five half-plans · *"new year's eve plans with friends"* · (vote on the place, Decided, save all photos) *(unused)*
+12. **Picking a date** — stop the "I can do Tuesday, maybe" loop · *"how to pick a date that works for everyone"* · (vote on the day, Decided, add to calendar) *(unused)*
+13. **Booking a table for a big group** — choose, book and share the place without twenty opinions · *"how to book a restaurant for a large group"* · (vote where to eat, place with address + Maps link) *(unused)*
+14. **The potluck** — who brings what, so you don't end up with six bags of chips · *"how to organize a potluck with friends"* · (Plan together, vote, Decided: who brings what) *(unused)*
+15. **The surprise party** — keep the plan where the guest of honour can't see it · *"how to plan a surprise party"* · (private, invite-only, Decided) *(unused)*
+16. **Not everyone has an iPhone** — planning with a mixed iPhone/Android group · *"group planning app iphone and android"* · (invite link opens in the browser, app.after-stories.com) *(unused)*
+17. **The bachelor/bachelorette weekend** — several days, one plan, one set of photos · *"how to plan a bachelorette weekend"* · (several days, Decided day by day, one stream) *(unused)*
+18. **A festival with friends** — meeting points and the day's plan when the signal dies · *"how to not lose your friends at a festival"* · (several days, places with Maps links, Decided day by day; never live location) *(unused)*
+19. **Movie or game night** — stop scrolling for an hour to pick the film · *"how to choose a movie with friends"* · (Free form or Party, vote which film, Decided) *(unused)*
+20. **The office party** — a team event without a corporate tool or a reply-all thread · *"how to plan an office party"* · (Party, vote, private, Sign in with Apple, up to 50 people) *(unused)*
+21. **Kids' sports carpool** — who drives whom on Saturday, settled before Friday night · *"carpool schedule for kids sports"* · (Game day: who drives which child, out and home) *(unused)*
+22. **A farewell party for a friend** — a send-off for someone moving away, and the photos they take with them · *"farewell party ideas for a friend moving away"* · (Party, vote, one stream, save all photos) *(unused)*
 
 When fewer than three unused entries are left, say so in the final report so a
 human can refill the bank.
