@@ -1,6 +1,6 @@
 # After Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: <2026-12-12> (<as-nye-fresh-start N1 built; Postiz + Buffer scheduled 2026-12-13>)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-12 (as-nye-fresh-start N1 built; Postiz + Buffer scheduled 2026-12-13)
 
 > Plan for a TikTok content program built to grow organic awareness and installs of the
 > **After Stories** app. Every word of copy in this plan must come from the brand sources named
