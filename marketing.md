@@ -1087,6 +1087,20 @@ rows are left, new rows follow §6 "When the plan runs short" and name their lan
 
 ## 8. Learnings log
 
+<!-- what-works: 2026-12-20 -->
+- No pattern yet: n=4 reels have 7-day results, the rule needs 8+. All four stalled under 300 (§7): reach 129, 12, 7, 5, median 9.5. Everything below is an early sign.
+- Early sign (n=1): the R3 "day after" cut (as-nye-day-after, Tue, 19h) reached 129, eng 2, over 10x the other three. Do more of: a morning-after street scene, one person from behind, a concrete scenario hook. Repeat it once with a fresh shoot before calling it a lane (never repost, §7).
+- Early sign (n=1 each): N1 app demo 12, N2 carousel 7, R4 proof drop 5 (worst, eng 0). Stop nothing on n=1. Drop candidates if their next run stays under 10: R4 and the N2 beach carousel.
+- Funnel counts more than likes: eng is 0 on 3 of 4 posts. Early sign (n=3 landings, 7 days): all 3 came from Facebook, 2 App Store taps (66.7%). Keep the FB story-led caption and judge by landings.
+- Hook: early sign (n=4, log snapshots, not 7-day): the three weak posts lost most viewers fast (skip 81% / 60% / 100%, avg watch 3s / 6s / 1s); R3 skipped 50%, avg watch 4s. Do: frame 0 is a scene, never a title.
+- Carousels: n=1, saves 0, and it was rendered as a reel, so saves can't be judged yet. Reels are judged on reach: all four are under 300.
+- Timing: no signal. Weekdays n=1 each (Tue 129, Wed 12, Fri 7, Sat 5); 19h n=3 median 12 vs 18h n=1 at 5. Keep the §4 window and cadence as they are.
+- Data gap: format is "not recorded" on all 4, so the by-format split is empty. Record format when a post goes out.
+- Keep 1 post in 5 for something untested: a native IG photo carousel, where saves can count.
+
+Next week, test: a second morning-after R3 with a fresh shoot and the same hook shape, to see whether reach 129 repeats (n=1 to n=2).
+<!-- /what-works -->
+
 **Post log** (one line per post, updated when the 48 h and 7-day numbers land):
 
 | Date | Video | Hook | 48 h / 7-day result (views / hook rate / shares) | Verdict |
