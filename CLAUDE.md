@@ -45,6 +45,12 @@ the app repo (`after-stories/web/screenshots/`, its README) and brought in with
 `python3 tools/browser-screens.py`, which crops and sizes them and fails if their shape no longer
 matches the component. `src/lib/screens.test.ts` requires every one in every locale.
 
+The home hero shows a 3D iPhone going through the app's screens: a looping transparent video
+rendered with the `render-phone` skill (Blender) and cropped by `tools/hero-video.sh` into
+`public/app/<locale>/hero-3d.webm` + `.webp` (its first frame). `src/lib/heroVideo.ts` lists the
+locales that have one (only `en` so far; the others keep `summary-phone.webp`) and keeps WebKit,
+which can't draw transparent WebM, on the still.
+
 ## Download links and analytics (live since 2026-10-18, #59)
 
 After Stories is on the App Store (app id **6815212070**). The direct CTA is Apple's official
