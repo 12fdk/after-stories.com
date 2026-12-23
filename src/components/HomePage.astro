@@ -66,7 +66,8 @@ const heroVideo = heroVideos[locale];
           heroVideo ? (
             <div class="stage-screen stage-3d">
               <img src={heroVideo.still} alt={h.how.beats.map((b) => b.name).join(", ")} width={heroVideo.width} height={heroVideo.height} fetchpriority="high" decoding="async" />
-              <video class="hero-video" data-src={heroVideo.video} width={heroVideo.width} height={heroVideo.height} muted loop playsinline preload="none" aria-hidden="true" />
+              <canvas class="hero-video" width={heroVideo.width} height={heroVideo.height} aria-hidden="true" />
+              <video class="hero-source" data-src={heroVideo.video} muted loop playsinline preload="none" hidden />
             </div>
           ) : (
             <div class="stage-screen">
@@ -146,16 +147,19 @@ const heroVideo = heroVideos[locale];
 </Base>
 
 <script>
-  import { playsAlphaWebm } from "../lib/heroVideo";
+  import { playStackedAlpha } from "../lib/heroVideo";
 
-  // The still is the video's first frame: the video loads behind it and takes over once it
-  // plays, so nothing jumps. Reduced motion and WebKit (no transparent WebM) keep the still.
-  const video = document.querySelector<HTMLVideoElement>(".hero-video");
+  // The still is the video's first frame: the video loads behind it and takes over once its first
+  // frame is on the canvas, so nothing jumps. Reduced motion keeps the still.
+  const video = document.querySelector<HTMLVideoElement>(".hero-source");
+  const canvas = document.querySelector<HTMLCanvasElement>(".hero-video");
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (video?.dataset.src && !still && playsAlphaWebm(navigator.userAgent)) {
-    video.addEventListener("playing", () => video.parentElement?.classList.add("is-playing"), { once: true });
+  if (video?.dataset.src && canvas && !still) {
     video.src = video.dataset.src;
-    video.play().catch(() => {});
+    video.play().then(
+      () => playStackedAlpha(video, canvas, () => canvas.parentElement?.classList.add("is-playing")),
+      () => {},
+    );
   }
 </script>
 
