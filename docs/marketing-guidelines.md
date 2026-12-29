@@ -36,11 +36,19 @@ Learn this section. Everything else in the file is how to use it.
 | | English | Danish |
 | --- | --- | --- |
 | **Full** (captions, blog, voice, replies) | After Stories is an app for one event with your group: a dinner, a party, a weekend away. Everyone votes on the plan, shares photos in one place, and saves them all with one tap the morning after. | After Stories er en app til ét event med din gruppe: en middag, en fest, en weekendtur. Alle stemmer om planen, deler billeder ét sted og gemmer dem alle med ét tryk morgenen efter. |
-| **Short** (on screen, ≤ 12 words) | The app for one event with your group. | Appen til ét event med din gruppe. |
+| **Slogan** (on screen, end card, bio) | Plan the event. Keep the pictures. | Planlæg eventet. Behold billederne. |
 
+- **The slogan** (Robert, 2026-12-29) replaces *The app for one event with your group.* in every
+  video, carousel, ad and bio. In a piece about one occasion, swap the one word *event* for it:
+  *Plan the ski trip. Keep the pictures.* · *Plan the dinner. Keep the pictures.* The rest stays
+  word for word, with full stops, and one piece uses the same version throughout. With no clear
+  occasion, use *event*. *Pictures* is the slogan's word; everywhere else we say *photos* (§5).
+- **The website and the App Store** keep *The app for one event with your group.* until Robert
+  decides otherwise. The full sentence is unchanged everywhere.
 - The three examples may be swapped for the piece's own occasion (*a birthday, the kids' match,
   the office party*). Everything else in the sentence stays word for word.
-- German, French and Spanish, for the site and any piece in those languages:
+- German, French and Spanish, for the site and any piece in those languages (the short line is
+  the site's; the slogan has no version in these languages yet):
 
   | | Short | Full |
   | --- | --- | --- |
@@ -105,7 +113,8 @@ most-liked photo, the most-liked message, what you decided, and every picture.*
 Before anything is delivered, read it as someone who has never heard of After Stories and has
 only this one piece: no bio, no site, no earlier video. They must be able to answer:
 
-1. **What is it?** (an app for one event with your group)
+1. **What is it?** (an app for planning an event and keeping its photos: the slogan, plus the real
+   app on screen; the caption's full sentence says it in words)
 2. **What does it do for me?** (the one proof in this piece)
 3. **What do I do now?** (after-stories.com, or the App Store)
 
@@ -114,7 +123,7 @@ the post file, under `Stranger test:`, quoting the line in the piece that gives 
 
 ## 4. The rules
 
-1. **Say what it is, every time.** The sentence from §2.1, full or short, is in the body of every
+1. **Say what it is, every time.** The slogan or the full sentence from §2.1 is in the body of every
    piece: on screen in a video, on a slide in a carousel, in the caption, at the first mention in
    a blog post. Not only in the bio or on the end card.
 2. **One piece: one situation, one proof.** Not a tour. A second proof is a second piece.
@@ -137,7 +146,7 @@ the post file, under `Stranger test:`, quoting the line in the piece that gives 
 9. **Say the platform plainly.** An iPhone app, and in the browser at `app.after-stories.com`
    on a computer or Android, where anyone can start an event or join from the invite link (Robert,
    2026-11-09, §11 decision 6). Never promise an Android app.
-10. **End on the next step**, the same every time. The end card is the icon, the short sentence
+10. **End on the next step**, the same every time. The end card is the icon, the slogan (§2.1)
     and `after-stories.com` (Robert, 2026-11-05; it was the icon and the URL only since
     2026-10-29). Still no "Download on the App Store" text. The caption's last line is the
     channel's link line (`marketing.md` §2).
@@ -193,16 +202,16 @@ name a real child.
 | Beat | What | Rule |
 | --- | --- | --- |
 | 1. Situation | The opening line, from §2.3 column 3 or the lane's situations | In their words; no product fact |
-| 2. What it is | The short sentence on screen (spoken in full if there is a voice) | Before the halfway mark |
+| 2. What it is | The slogan on screen (spoken in full if there is a voice) | Before the halfway mark |
 | 3. The proof | The real app doing the one proof, with its line from §2.3 | At least 2 seconds of the app, readable |
-| 4. End card | The icon, the short sentence, `after-stories.com` | Rule 10. A muted, unread video still says what it is |
+| 4. End card | The icon, the slogan, `after-stories.com` | Rule 10. A muted, unread video still says what it does |
 
 Caption: line 1 the situation as a question; line 2 the **full** sentence; the last line the
 channel's link line (`marketing.md` §2); then the hashtags. The proof's line is on screen, so the
 caption doesn't repeat it.
 
 **Carousel / photo post:** slide 1 the situation; 2–3 slides the viewer nods at (no product
-fact); then one slide with the short sentence over a real app frame; the last slide the proof's
+fact); then one slide with the slogan over a real app frame; the last slide the proof's
 line and `after-stories.com`.
 
 **Blog post:** the article still helps on its own, with at most two mentions (`prompt.md` §4).
@@ -210,11 +219,10 @@ The first mention is the full sentence. The mention uses the one proof that answ
 article's problem. The FAQ has *"What is After Stories?"*, answered with the full sentence plus
 the platform line (rule 9), because FAQ answers are quoted without the article around them.
 
-**Paid ad:** an ad may be an ad. The short sentence is on screen within 3 seconds; then one
+**Paid ad:** an ad may be an ad. The slogan is on screen within 3 seconds; then one
 proof; then the price line (§8) and the App Store.
 
-**Profile bio:** *The app for one event with your group. Plan it together. Everyone gets the
-photos.* Then the link.
+**Profile bio:** *Plan the event. Keep the pictures.* Then the full sentence if it fits, and the link.
 
 **Answering "what is this?"** in a comment: the full sentence, one proof, the link. Nothing else.
 
@@ -302,9 +310,9 @@ what now? *the link*. After: all three answered.
 | Beat | On screen |
 | --- | --- |
 | 1 | "wait, what time was it again?" (a still: coats by a door) |
-| 2 | **The app for one event with your group.** |
+| 2 | **Plan the event. Keep the pictures.** |
 | 3 | The real app: the vote, then *Event details* at the top. "What's decided stays at the top. Nobody scrolls back." |
-| 4 | The icon · The app for one event with your group. · after-stories.com |
+| 4 | The icon · Plan the event. Keep the pictures. · after-stories.com |
 
 ## 10. How this file sits with the others
 
@@ -325,7 +333,8 @@ and a several-day event. Until it exists, use only moments checked frame by fram
 | --- | --- | --- | --- |
 | 1 | The sentence (§2.1) | "an app for one event with your group", plus the two outcomes | "A private group chat for one event": understood faster, but it puts us in the category we call the villain |
 | 2 | The line that leads (§2.2) | *Plan it together. Everyone gets the photos.* leads; the tagline is the sign-off | The tagline as the headline, with the sentence under it |
-| 3 | The end card (rule 10) | The icon, the short sentence, the URL | The icon and the URL only (the rule of 2026-10-29) |
+| 3 | The end card (rule 10) | The icon, the short sentence (since 2026-12-29 the slogan, decision 7), the URL | The icon and the URL only (the rule of 2026-10-29) |
 | 4 | Price (§8) | One fixed line: *Free to plan, chat and share photos.* | Saying nothing (the rule since 2026-10-03) |
 | 5 | The lane split (§6) | Friends at least half; parents and colleagues share the rest by season | One lane only for 30 days |
 | 6 | The browser (Robert, 2026-11-09) | Since anyone can create an event in the browser (app repo #761), the web app is the site's second, equal call to action, beside the App Store badge everywhere, with its own section on the home page | Joining only, with no call to action (the rule until 2026-11-09); the web app as a supporting fact only |
+| 7 | The slogan (Robert, 2026-12-29) | *Plan the event. Keep the pictures.*, with *event* swapped for the piece's occasion; on screen, on the end card and in the bio | *The app for one event with your group.* (the short sentence since 2026-11-05): Robert didn't like it as the ending of every video |

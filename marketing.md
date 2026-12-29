@@ -1,6 +1,6 @@
 # After Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-28 (as-ski-where built: postiz + buffer; §8 entry)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (new slogan on screen and on the end card; §8 entry)
 
 > Plan for a TikTok content program built to grow organic awareness and installs of the
 > **After Stories** app. Every word of copy in this plan must come from the brand sources named
@@ -19,7 +19,8 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
 - Live site `https://after-stories.com/` (and `llms.txt`) — the verbatim lines on screen.
 
 **Locked marketing decisions (from positioning.md and marketing-guidelines.md):**
-- **Say what it is in every piece:** *The app for one event with your group.* on screen, the
+- **Say what it is in every piece:** the slogan *Plan the event. Keep the pictures.* on screen
+  (*event* may be swapped for the row's occasion: *Plan the ski trip. Keep the pictures.*), the
   full sentence in the caption (guidelines §2.1). **One situation, one proof** per piece
   (guidelines §2.3): 1 the plan stays on top · 2 everyone's photos in one place · 3 then it's gone.
 - Name: **After Stories** everywhere. Not "AFTER".
@@ -222,7 +223,7 @@ openverse.org that I have asked you to"). This rule is permanent: do not go back
   the sound) — post the main mp4, never the -silent.mp4. If Robert posts the -silent.mp4
   with a TikTok sound, delete the "Music: …" line from the post text (it credits the embedded
   track only). The delivery message says so.
-- Pinned comment on every video: the one-liner + the CTA ("after-stories.com — link in bio"),
+- Pinned comment on every video: the slogan (guidelines §2.1) + the CTA ("after-stories.com — link in bio"),
   because TikTok search indexes comments too.
 - **Instagram / Facebook (Robert, 2026-11-01):** Instagram max 5 hashtags, built the same
   way, `#afterstories` included; Facebook 0–2 hashtags. The Reel is the **main mp4** with its
@@ -255,7 +256,7 @@ openverse.org that I have asked you to"). This rule is permanent: do not go back
 12. **Stranger test** (guidelines §3): someone with only this piece can say what it is, what it
     does for them and what to do next. The shotlist and the post file carry `Stranger test:`
     with the three quoted lines. A fail is not delivered.
-13. **What it is, on screen** before the halfway mark (the short sentence), the full sentence
+13. **What it is, on screen** before the halfway mark (the slogan, guidelines §2.1), the full sentence
     as caption line 2, the row's one proof shown in the **real app** for at least 2 s
     (guidelines §7). A build with no real app footage fails item 12.
 
@@ -441,7 +442,7 @@ the row's Hook column is the product beat (placed per the format, never at frame
 frame 0 comes from the Hook doctrine bank; log the shipped frame-0 line in the post log's
 Hook cell. In Lane 2 the row's hook stays the frame-0 line. The lane and format change the
 presentation only. Every format keeps the hard rules (§3), the end card (icon + the
-short sentence + after-stories.com since 2026-11-05 — no download text, brand skin), `aiMedia` per its
+slogan + after-stories.com since 2026-12-29 — no download text, brand skin), `aiMedia` per its
 spec note, and an Openverse track (Lane 1 builds deliver the
 `-silent.mp4` as the default post route, §3 "Sound").
 
@@ -520,8 +521,8 @@ hook, a scenario or on screen.
   with `upper: false`, `accent: '#FF2D6F'`, `ink: '#FFFFFF'`, `bg: '#0B0C0E'`; every
   caption scene has one `text` of 4–7 words, `at: 'bottom'`, no `sub` (the template
   enforces ≥ 44 px); the end card uses `end.text: 'after-stories.com'`,
-  `end.sub: 'The app for one event with your group.'` (Robert 2026-11-05: the end card says what
-  the app is; it replaced the URL-and-logo-only rule of 2026-10-29), `end.seconds: 2`,
+  `end.sub: 'Plan the event. Keep the pictures.'` (Robert 2026-12-29; *event* may be swapped
+  for the row's occasion, the same version as earlier in the video; a line under the URL replaced the URL-and-logo-only rule of 2026-10-29), `end.seconds: 2`,
   `end.image` = the icon. Still no "Download on the App Store" text on any end card. The brand skin
   survives in the accent colour, the end card and the font family only.
 - **Imperfections stay:** grain, wobble, an uncomposed frame. A perfectly centred,
@@ -579,7 +580,7 @@ The claim sheet that stood here (2026-10-15) is replaced by `docs/marketing-guid
 browser since 2026-10-20), "iOS 27+" (iOS 26), "one event = one day" and "never claim a weekend
 in ONE event" (several days since app 1.3), "never claim an Add to calendar" (it exists).
 
-- **On-screen product lines:** the short sentence (guidelines §2.1), the line that leads
+- **On-screen product lines:** the slogan (guidelines §2.1), the line that leads
   (§2.2) and the row's proof line (§2.3), verbatim. A site line may be used only if it passes
   guidelines rule 5 (it makes sense on its own).
 - **Facts:** only guidelines §8 ("True today" may be said; "Not true today" never).
@@ -1450,6 +1451,7 @@ built 2026-12-19: **as-nye-food** (N2 photo-mode carousel, channel both — Post
 2026-12-23 | built as-nye-new-year (both, EXPLORE X3 type-led) — first type-led posted reel: bold skin (pink bars, near-black Anybody 800) on 4 fresh charcoal textures (as-social-20261223-t1..t4); hook -> save line over the REAL save-phone.webp screenshot full-screen (03_TheEvent 23.5-30.0 s exhausted vs last 12; day-after fallback, new treatment) -> 48-h deletion line -> "Then it is gone."; 15.0 s; OPENVERSE FALLBACK - mood 4 exhausted + 429 daily quota: synth variant 4 (repeats city-trip; all 6 variants used in the last 6); Postiz cmy0noh580008uwduhonqb6ir at 2026-12-24T18:00+01:00, Buffer 6b2c3fadee91708c6ed4131c due 2026-12-24T13:52Z; Claude review PASS.
 - 2026-12-27 as-ski-slope-pics (EXPLORE X7): POV action-cam reel — crossed poles, friends from behind, looking down (3 fresh POV stills) + real app cut 03_TheEvent 28.0–30.0 s (morning-after summary, All photos grid + Save all photos, re-cut after review round 1) + end card. Synth bed variant 2 (OPENVERSE FALLBACK: all mood words exhausted, 47 tracks credited). IG/FB postiz:cmy6eb6jq000nuwaf7hhdu98y at 2026-12-28T18:00+01:00; TikTok buffer:6b318b6a7b4f623d92a1b8ef due 2026-12-28T08:05Z. Claude review PASS round 2.
 - 2026-12-28 as-ski-where (both, EXPLORE X8 text-wall comment-bait) — first text-only reel, no AI media (aiMedia false, no AI label): full-bleed flat hot-pink #FF2D6F type wall, near-black Anybody 800, one sentence per hard cut, dark only for the real app + end card; 02_CarPool 3.0–5.0 s proof-1 cut (frame-verified, fresh window) + icon end card; CTA "Tag the planner in your group" (planner question used 12-27); OPENVERSE FALLBACK — mood 3: 6+8 ids already credited, rest never reached (429 rate limit after retries), synth bed variant 3; IG/FB postiz:cmy7s52hh000wuwaf4xx5jyu9 at 2026-12-29T18:00+01:00; TikTok buffer:6b32d24861da62bb5d349169 due 2026-12-29T06:05Z; Claude design+review PASS round 1.
+- 2026-12-29 (Robert, slogan): **"Plan the event. Keep the pictures."** replaces "The app for one event with your group." on screen, on the end card and in the pinned comment of every new build; *event* may be swapped for the row's occasion ("Plan the ski trip. Keep the pictures."). Why: Robert didn't like the old line as the ending of every video. The full sentence in the caption is unchanged. Videos already built or scheduled keep the old line. Source: guidelines §2.1 and §11 decision 7.
 
 ## 9. Open questions & watch items
 
