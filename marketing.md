@@ -1,6 +1,6 @@
 # After Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (new slogan on screen and on the end card; §8 entry)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (as-ski-last-winter built on both channels; §7 row for as-nye-not-sent)
 
 > Plan for a TikTok content program built to grow organic awareness and installs of the
 > **After Stories** app. Every word of copy in this plan must come from the brand sources named
@@ -1452,6 +1452,7 @@ built 2026-12-19: **as-nye-food** (N2 photo-mode carousel, channel both — Post
 - 2026-12-28 as-ski-where (both, EXPLORE X8 text-wall comment-bait) — first text-only reel, no AI media (aiMedia false, no AI label): full-bleed flat hot-pink #FF2D6F type wall, near-black Anybody 800, one sentence per hard cut, dark only for the real app + end card; 02_CarPool 3.0–5.0 s proof-1 cut (frame-verified, fresh window) + icon end card; CTA "Tag the planner in your group" (planner question used 12-27); OPENVERSE FALLBACK — mood 3: 6+8 ids already credited, rest never reached (429 rate limit after retries), synth bed variant 3; IG/FB postiz:cmy7s52hh000wuwaf4xx5jyu9 at 2026-12-29T18:00+01:00; TikTok buffer:6b32d24861da62bb5d349169 due 2026-12-29T06:05Z; Claude design+review PASS round 1.
 - 2026-12-29 (Robert, slogan): **"Plan the event. Keep the pictures."** replaces "The app for one event with your group." on screen, on the end card and in the pinned comment of every new build; *event* may be swapped for the row's occasion ("Plan the ski trip. Keep the pictures."). Why: Robert didn't like the old line as the ending of every video. The full sentence in the caption is unchanged. Videos already built or scheduled keep the old line. Source: guidelines §2.1 and §11 decision 7.
 - 2026-12-29 | §7 review (nightly) | — | as-nye-not-sent (R4, Postiz cmxwdpbcn0007uw8tu4f80vl6): 7-day — IG views 22, reach 15, saves 0, likes 0, comments 0, shares 0, reposts 1, avg watch 4 s, skip 73 %; FB plays 0, eng 0. | EXPLORE MODE: R4 proof drop; reach 15 = 1.1× the median (13.5) — beat the median, stalled (under 300 at 7 days); never re-post (§7)
+- 2026-12-29 as-ski-last-winter (both, EXPLORE X9 vanishing act) — locked-off night-hallway pixilation: ski gear vanishes by hard jump cut (4 stills, seed 20261229, 9:16) until only the face-down print remains; quiet-magic tone. Real-app cut 03_TheEvent.mp4 27.5–28.0 s (settled, hash-verified), tight crop 886:490:0:1300 padded (all full-frame morning-after windows logged). OPENVERSE FALLBACK — mood 4 exhausted (1 credited id, 0 hits, neighbours credited); synth bed variant 4. IG/FB postiz:cmy97mj840016uwafygjqv08h at 2026-12-30T18:00+01:00; TikTok buffer:6b34241b929979eff772f5eb due 2026-12-30T05:24Z. CTAs: Save this for your next trip (IG) / Send this to your group chat (FB, TikTok). Claude review PASS round 1 (caption-over-UI minor fixed, re-rendered); Gate 1 passed (FB invented number fixed before create).
 
 ## 9. Open questions & watch items
 
