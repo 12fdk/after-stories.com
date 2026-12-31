@@ -1,6 +1,6 @@
 # After Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-30 (as-ski-drivers X10 windscreen carousel built on both channels)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (as-ski-apres X11 claymation built on both channels)
 
 > Plan for a TikTok content program built to grow organic awareness and installs of the
 > **After Stories** app. Every word of copy in this plan must come from the brand sources named
@@ -1454,6 +1454,7 @@ built 2026-12-19: **as-nye-food** (N2 photo-mode carousel, channel both — Post
 - 2026-12-29 as-ski-last-winter (both, EXPLORE X9 vanishing act) — locked-off night-hallway pixilation: ski gear vanishes by hard jump cut (4 stills, seed 20261229, 9:16) until only the face-down print remains; quiet-magic tone. Real-app cut 03_TheEvent.mp4 27.5–28.0 s (settled, hash-verified), tight crop 886:490:0:1300 padded (all full-frame morning-after windows logged). OPENVERSE FALLBACK — mood 4 exhausted (1 credited id, 0 hits, neighbours credited); synth bed variant 4. IG/FB postiz:cmy97mj840016uwafygjqv08h at 2026-12-30T18:00+01:00; TikTok buffer:6b34241b929979eff772f5eb due 2026-12-30T05:24Z. CTAs: Save this for your next trip (IG) / Send this to your group chat (FB, TikTok). Claude review PASS round 1 (caption-over-UI minor fixed, re-rendered); Gate 1 passed (FB invented number fixed before create).
 - 2026-12-30 | §7 review (nightly) | — | as-nye-brunch (X1 case-file, Postiz cmxxro8ud000iuw8tzvf86fz0): 7-day — IG views 13, reach 6, saves 0, likes 0, comments 0, shares 0, reposts 0, avg watch 3 s, skip 71 %; FB plays 0, eng 0. | EXPLORE MODE: X1 comic case-file reel (fixed top-down camera, cold high-key light, mock-serious score); reach 6 = 0.4× the median (15) — below the median, stalled (under 300 at 7 days); never re-post (§7)
 - 2026-12-30 as-ski-drivers (both, EXPLORE X10 windscreen) — first true photo-mode carousel on this account: 6 slides (5 fresh frost-windscreen stills + real 02_CarPool 8.0 s carpool frame, hash-verified, caption-overlap fixed by cropping above the first card), deadpan 5 am who-drives, slogan at 5.0 s before halfway, save CTA. Real Openverse track (mood 5 exhausted → mood-4 neighbour): lucky-acoustic-ea4ef155.mp3 start 61. IG/FB postiz:cmyanz9il001huwafagxg9p70 at 2026-12-31T18:00+01:00 (reel render, spark#248 — IG save hypothesis untested); TikTok buffer:6b357b9d1ce30ac4b72208fd due 2026-12-31T13:52Z. Claude review PASS round 1.
+- 2026-12-31 as-ski-apres (both, EXPLORE X11 claymation) — first clay stop-motion reel: 3 fresh plasticine stills (terrace / helmets+mugs / boots; butter-yellow lilac coral on powder-blue, backs only, no faces) + 03_TheEvent 24.5-27.0 s morning-after cut (fresh window, sha 4a4fd798) + icon end card; DM-send CTA "Send this to your group chat"; OPENVERSE FALLBACK — mood 0 exhausted, mood 1/2 words 0 or credited, mood 5 429-limited; synth bed variant 0. postiz:cmyc35v4y000buwesk7vf7in5 at 2027-01-01T20:00+01:00 (18:00 refused by the 7-in-7 cap); buffer:6b36cb6d1ce30ac4b7b30926 due 2027-01-01T16:00Z.
 
 ## 9. Open questions & watch items
 
